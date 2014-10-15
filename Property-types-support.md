@@ -1,0 +1,26 @@
+OType|Visualization|View Mode|Edit Mode
+-----|-------------|---------|---------
+BOOLEAN|default||
+INTEGER|default||
+SHORT|default||
+LONG|default||
+FLOAT|default||
+DOUBLE|default||
+DATETIME|default||
+STRING|default||
+BINARY|default||
+EMBEDDED|default||
+EMBEDDEDLIST|default||
+EMBEDDEDSET|default||
+EMBEDDEDMAP|default||
+LINK|default||
+LINKLIST|default||
+LINKSET|default||
+LINKMAP|default||
+BYTE|default||
+TRANSIENT|default||
+DATE|default||
+CUSTOM|default||
+DECIMAL|default||
+LINKBAG|default||
+ANY|default||
