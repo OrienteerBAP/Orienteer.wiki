@@ -1,4 +1,4 @@
-OType|Visualization|View Mode|Edit Mode|Comment
+OType|Vis.|View|Edit|Comment
 -----|-------------|---------|---------|-------
 BOOLEAN|default|true or false text| Checkbox|
 INTEGER|default|text| text field|
