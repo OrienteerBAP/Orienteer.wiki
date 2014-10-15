@@ -1,1 +1,14 @@
 Welcome to the Orienteer wiki!
+
+# Development Documentation
+
+[[Property types support]]
+
+## Standalone build
+
+There are two options to build Orinteer:
+* Embedded (To build execute ```mvn clean install```)
+* Standalone (To build execute ```mvn -Pstandalone clean install```)
+
+Maven profile "standalone" will package jetty lib right into WAR file.
+
