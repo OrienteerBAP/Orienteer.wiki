@@ -2,6 +2,7 @@ Welcome to the Orienteer wiki!
 
 # Development Documentation
 
+[[How to run Orienteer on Heroku]]
 [[Property types support]]
 
 ## Standalone build
