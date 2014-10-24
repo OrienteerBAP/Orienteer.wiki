@@ -1,8 +1,13 @@
 Welcome to the Orienteer wiki!
 
+# How-to
+
+* [[How to make calculable property]]
+* [[How to localize interface, classes, properties, etc.| How to localize interface]]
+* [[How to run Orienteer on Heroku]]
+
 # Development Documentation
 
-* [[How to run Orienteer on Heroku]]
 * [[Property types support]]
 
 ## Standalone build
