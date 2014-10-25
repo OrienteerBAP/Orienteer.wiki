@@ -6,7 +6,7 @@ SHORT|default|text| text field|
 LONG|default|text| text field|
 FLOAT|default|text| text field|
 DOUBLE|default|text| text field|
-DATETIME|default|text| text field|Should be improoved by date-time picker
+DATETIME|default|text| text field|[Issue #40](../../issue/40)
 STRING|default|text| text field|
 BINARY|default|NOT SUPPORTED|NOT SUPPORTED| Should be improoved
 EMBEDDED|default|NOT SUPPORTED|NOT SUPPORTED| Should be improoved
@@ -22,7 +22,7 @@ LINKSET|table|Table with references documents|Buttons to add, remove, select, re
 LINKMAP|default|NOT SUPPORTED|NOT SUPPORTED| TBD
 BYTE|default|text| text field|
 TRANSIENT|default|NOT SUPPORTED|NOT SUPPORTED|
-DATE|default|text| text field|Should be improoved by date picker
+DATE|default|text| text field|[Issue #40](../../issue/40)
 CUSTOM|default|NOT SUPPORTED|NOT SUPPORTED|
 DECIMAL|default|text| text field|
 LINKBAG|default|List of links|NOT SUPPORTED| TBD
