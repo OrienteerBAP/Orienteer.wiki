@@ -9,6 +9,7 @@ Welcome to the Orienteer wiki!
 # Development Documentation
 
 * [[Property types support]]
+* [[Special URLs]]
 
 ## Standalone build
 
