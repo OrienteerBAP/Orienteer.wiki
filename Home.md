@@ -10,6 +10,7 @@ Welcome to the Orienteer wiki!
 
 * [[Property types support]]
 * [[Special URLs]]
+* [[Reuse Orienteer testing micro-framework]]
 
 ## Standalone build
 
