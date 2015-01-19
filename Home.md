@@ -11,6 +11,7 @@ Welcome to the Orienteer wiki!
 * [[Property types support]]
 * [[Special URLs]]
 * [[Orienteer testing micro-framework]]
+* [[Ignoring changes in orienteer.properties file]]
 
 ## Environments types
 
