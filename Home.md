@@ -12,11 +12,8 @@ Welcome to the Orienteer wiki!
 * [[Special URLs]]
 * [[Orienteer testing micro-framework]]
 
-## Standalone build
+## Environments types
 
-There are two options to build Orinteer:
-* Embedded (To build execute ```mvn clean install```)
-* Standalone (To build execute ```mvn -Pstandalone clean install```)
-
-Maven profile "standalone" will package jetty lib right into WAR file.
-
+There are two options to runOrinteer:
+* web (artifact of orienteer-war project)
+* standalone (artifact of orienteer-standalone project)
