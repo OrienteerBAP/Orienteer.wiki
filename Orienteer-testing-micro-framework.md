@@ -36,7 +36,7 @@ A long with common dependency on Orienteer
 
 ```xml
 <dependency>
-	<groupId>ru.ydn.orienteer</groupId>
+	<groupId>org.orienteer</groupId>
 	<artifactId>orienteer-core</artifactId>
 	<version>${orienteer.version}</version>
 </dependency>
@@ -44,7 +44,7 @@ A long with common dependency on Orienteer
 include dependency to Orienteer and wicket-orientdb tests
 ```xml
 <dependency>
-	<groupId>ru.ydn.orienteer</groupId>
+	<groupId>org.orienteer</groupId>
 	<artifactId>orienteer-core</artifactId>
 	<version>${orienteer.version}</version>
 	<type>test-jar</type>
