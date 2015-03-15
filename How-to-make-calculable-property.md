@@ -17,3 +17,12 @@ select sum(a, b) as value from MyClass where @rid = ?
 ```sql
 select sum(e.salery) as value from Employee e where e.department = ? 
 ```
+
+In case of calculation just for a current row you can use short notation:
+```sql
+sum(a, b)
+```
+instead of
+```sql
+select sum(a, b) as value from MyClass where @rid = ?
+```
