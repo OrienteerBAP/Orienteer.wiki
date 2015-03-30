@@ -8,12 +8,12 @@ FLOAT|default|text| text field|
 DOUBLE|default|text| text field|
 DATETIME|default|text| text field with date-time picker|
 STRING|default|text| text field|
-BINARY|default|Link for file download|File upload|[Issue #41](../issues/41)
-BINARY|image|Image preview|Image upload|[Issue #42](../issues/42)
+BINARY|default|Link for file download|File upload|
+BINARY|image|Image preview|Image upload|TBD [Issue #42](../issues/42)
 EMBEDDED|default|NOT SUPPORTED|NOT SUPPORTED| Should be improved
-EMBEDDEDLIST|default|table with a list|table with a list and modify controls|
-EMBEDDEDSET|default|table with a set|table with a list and modify controls|
-EMBEDDEDMAP|default|NOT SUPPORTED|NOT SUPPORTED| Should be improved
+EMBEDDEDLIST|default|table with a list|table with a list and modify controls| Linked Class is not supported
+EMBEDDEDSET|default|table with a set|table with a list and modify controls| Linked Class is not supported
+EMBEDDEDMAP|default|table with a map|table with a map| Linked Class is not supported
 LINK|default|A href to the entity|Document selector|
 LINK|embedded|Embedded panel with the object|Selector|TBD [Issue #21](../issues/21)
 LINKLIST|default|List of links|List of links with controls|
