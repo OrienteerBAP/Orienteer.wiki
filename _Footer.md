@@ -1,0 +1,1 @@
+**Wanna check it out?** Use [demo server](http://demo.orienteer.org)! *(Usernames/passwords: admin/admin, writer/writer, reader/reader)*
