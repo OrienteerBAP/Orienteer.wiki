@@ -22,12 +22,15 @@ There are several ways to run Orienteer:
   * Or build orienteer-war module
 2. Deploy file on your application server
   * For most of modern application servers it'll be enough to place file in deployment directory
+  * Consider assignment of virtual hostname to the deployed application
+3. Go to in your browser to `http://<application hostname>:<port>` 
 
 # In development mode
 
 1. Go to orienteer-core module
 2. Run the following command in console `mvn jetty:run`
   * If you made some changes in Orienteer consider running `mvn clean jetty:run` 
+3. Go to in your browser to `http://localhost:8080`
 
 # On Heroku
 
