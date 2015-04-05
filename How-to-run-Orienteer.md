@@ -13,6 +13,7 @@ There are several ways to run Orienteer:
 2. Run jar file
   * Either execute in a console `java -jar orienteer-standalone.jar`
   * Or double click on a file
+3. Go to in your browser to `http://localhost:8080`
 
 # On application server
 
