@@ -1,3 +1,5 @@
+[[Home]]
+
 # How-to
 
 * [[How to run Orienteer]]
