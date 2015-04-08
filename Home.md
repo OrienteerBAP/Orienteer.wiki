@@ -1,5 +1,7 @@
 Welcome to the Orienteer wiki!
 
+* [[Benefits and Features]]
+
 # How-to
 
 * [[How to run Orienteer]]
