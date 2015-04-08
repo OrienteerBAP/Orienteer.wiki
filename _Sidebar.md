@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Benefits and Features]]
+* [[Key Benefits|Benefits]]
 
 # How-to
 
