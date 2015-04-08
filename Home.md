@@ -1,6 +1,6 @@
 Welcome to the Orienteer wiki!
 
-* [[Benefits and Features]]
+* [[Key Benefits|Benefits]]
 
 # How-to
 
