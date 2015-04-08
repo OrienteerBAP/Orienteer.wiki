@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Benefits and Features]]
 
 # How-to
