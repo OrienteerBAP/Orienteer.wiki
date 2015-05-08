@@ -6,10 +6,8 @@
 4. Save state of a page for personal use, for one of his role (if he has rights) or system wide
 5. Save state of a page for this particular instance or for a class
 6. Duplicate widgets on a page 
-7. Edit existing widgets
-8. Update widgets' data to the up-to-date state
-9. Specify widget name and title color
-10. Select icon/picture for widgets
+7. Edit configuration of existing widgets
+8. Select icon/picture for widgets
 
 ### Widgets:
 
