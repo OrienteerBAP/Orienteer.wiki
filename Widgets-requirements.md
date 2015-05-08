@@ -1,0 +1,1 @@
+It should be able to add new widgets according to a context 
