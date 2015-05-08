@@ -3,10 +3,12 @@ User should be able:
 1. Add and delete widgets from a page
 2. Resize widget if it allow that
 3. Reorder widgets on a page
-4. Save state of a page for personal use, for one of his group (if he has rights) or system wide
+4. Save state of a page for personal use, for one of his role (if he has rights) or system wide
 5. Save state of a page for this particular instance or for a class
 
 Widgets:
 
-1. Should be defined according to a domain
+1. Should be defined according to a domain. On a page you can work within some particular domain: only widget from that domain should be available.
 2. Should be pluggable by external wicket modules
+3. Should support settings of several layers: personal, role and system wide + settings just for this instance or for a class
+4. Widgets settings should be compatible with gridster definitions: max/min for width/height
