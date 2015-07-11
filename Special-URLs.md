@@ -9,3 +9,5 @@ URL|Description
 /login|Login page
 /logout|Logout current user
 /search|Open search page
+
+See [[Dashboard scopes]] for widgets scopes details
