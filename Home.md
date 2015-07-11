@@ -12,6 +12,7 @@ Welcome to the Orienteer wiki!
 # Development Documentation
 
 * [[Property types support]]
+* [[Dashboard scopes]]
 * [[Special URLs]]
 * [[Schema naming convention]]
 * [[Orienteer testing micro-framework]]
