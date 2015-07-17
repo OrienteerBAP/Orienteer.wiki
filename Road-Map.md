@@ -1,0 +1,29 @@
+High-level road map for Orienteer: to give direction for specific milestones
+
+
+### v1.0
+
+- [x] Generic functionality required for data warehouse systems
+ - [x] Schema manipulation: create/update/delete classes
+ - [x] View/modify/delete documents
+
+### v1.1
+
+- [x] Widgets functionality
+ - [x] Moving all pages to widgets approach
+
+### v1.2
+
+- [ ] In-place Localization
+ - [ ] For schema objects
+ - [ ] Document names/values
+- [ ] Binding commands for specific classes
+- [ ] Some OOB widgets
+ - [ ] Free HTML/JS editor
+ - [ ] OFunction widget
+
+### v1.3
+
+- [ ] Export/import
+ - [ ] For documents
+ - [ ] For schema
