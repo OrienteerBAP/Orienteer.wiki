@@ -7,12 +7,12 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [x] Schema manipulation: create/update/delete classes
  - [x] View/modify/delete documents
 
-### v1.1
+### [v1.1](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.1)
 
 - [x] Widgets functionality
  - [x] Moving all pages to widgets approach
 
-### v1.2
+### [v1.2](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.2)
 
 - [ ] In-place Localization
  - [ ] For schema objects
@@ -22,7 +22,7 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [ ] Free HTML/JS editor
  - [ ] OFunction widget
 
-### v1.3
+### [v1.3](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.3)
 
 - [ ] Export/import
  - [ ] For documents
