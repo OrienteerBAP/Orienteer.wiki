@@ -21,11 +21,13 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [ ] Document names/values
 - [ ] Binding commands for specific classes
 - [ ] Widgets enhancement
- - [ ] Some OOB widgets
-   - [ ] Free HTML/JS editor
-   - [ ] OFunction widget
-   - [ ] Widgets for vertexes and edges
-   - [ ] Piwot widget
+ - [ ] Assigning dashboard to a specific role/user
+ - [ ] Saving dashboard for a specific OClass or specific ODocument
+- [ ] Some OOB widgets
+ - [ ] Free HTML/JS editor
+ - [ ] OFunction widget
+ - [ ] Widgets for vertexes and edges
+ - [ ] Piwot widget
 - [ ] Audit logs
 
 ### [v1.3](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.3)
