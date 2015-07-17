@@ -20,10 +20,12 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [ ] For schema objects
  - [ ] Document names/values
 - [ ] Binding commands for specific classes
-- [ ] Some OOB widgets
- - [ ] Free HTML/JS editor
- - [ ] OFunction widget
- - [ ] Piwot widget
+- [ ] Widgets enhancement
+ - [ ] Some OOB widgets
+   - [ ] Free HTML/JS editor
+   - [ ] OFunction widget
+   - [ ] Widgets for vertexes and edges
+   - [ ] Piwot widget
 - [ ] Audit logs
 
 ### [v1.3](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.3)
