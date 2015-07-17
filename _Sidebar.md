@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Key Benefits|Benefits]]
 * [[Road Map]]
+
 # How-to
 
 * [[How to run Orienteer]]
