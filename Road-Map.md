@@ -23,6 +23,7 @@ High-level road map for Orienteer: to give direction for specific milestones
 - [ ] Some OOB widgets
  - [ ] Free HTML/JS editor
  - [ ] OFunction widget
+ - [ ] Piwot widget
 - [ ] Audit logs
 
 ### [v1.3](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.3)
