@@ -24,7 +24,6 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [ ] Assigning dashboard to a specific role/user
  - [ ] Saving dashboard for a specific OClass or specific ODocument
 - [ ] OOB widgets
- - [ ] Free HTML/JS editor
  - [ ] OFunction widget
  - [ ] Widgets for vertexes and edges
  - [ ] Security widgets: global and per role
@@ -38,6 +37,7 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [ ] Clusters management
  - [ ] Scheduler management
  - [ ] Statistics
+ - [ ] Free HTML/JS editor
 - [ ] Export/import
  - [ ] For documents
  - [ ] For schema
