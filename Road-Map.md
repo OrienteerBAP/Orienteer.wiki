@@ -7,6 +7,8 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [x] Schema manipulation: create/update/delete classes
  - [x] View/modify/delete documents
 
+[Released!](https://github.com/OrienteerDW/Orienteer/releases/tag/v1.0)
+
 ### [v1.1](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.1)
 
 - [x] Widgets functionality
