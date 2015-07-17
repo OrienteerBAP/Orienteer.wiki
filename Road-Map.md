@@ -23,16 +23,19 @@ High-level road map for Orienteer: to give direction for specific milestones
 - [ ] Widgets enhancement
  - [ ] Assigning dashboard to a specific role/user
  - [ ] Saving dashboard for a specific OClass or specific ODocument
-- [ ] Some OOB widgets
+- [ ] OOB widgets
  - [ ] Free HTML/JS editor
  - [ ] OFunction widget
  - [ ] Widgets for vertexes and edges
  - [ ] Security widgets: global and per role
+ - [ ] ToolsPage and widgets: SQL executor, OrientDB studio, Wicket-Console
  - [ ] Piwot widget
 - [ ] Audit logs
 
 ### [v1.3](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.3)
 
+- [ ] OOB Widgets
+ - [ ] Clusters management
 - [ ] Export/import
  - [ ] For documents
  - [ ] For schema
