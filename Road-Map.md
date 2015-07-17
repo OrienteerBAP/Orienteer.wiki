@@ -1,7 +1,7 @@
 High-level road map for Orienteer: to give direction for specific milestones
 
 
-### v1.0
+### [v1.0](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.0)
 
 - [x] Generic functionality required for data warehouse systems
  - [x] Schema manipulation: create/update/delete classes
