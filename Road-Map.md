@@ -27,7 +27,7 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [ ] Free HTML/JS editor
  - [ ] OFunction widget
  - [ ] Widgets for vertexes and edges
- - [ ] Security widgets: global and on ORole
+ - [ ] Security widgets: global and per role
  - [ ] Piwot widget
 - [ ] Audit logs
 
