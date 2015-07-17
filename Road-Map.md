@@ -37,6 +37,7 @@ High-level road map for Orienteer: to give direction for specific milestones
 - [ ] OOB Widgets
  - [ ] Clusters management
  - [ ] Scheduler management
+ - [ ] Statistics
 - [ ] Export/import
  - [ ] For documents
  - [ ] For schema
