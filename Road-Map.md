@@ -41,3 +41,9 @@ High-level road map for Orienteer: to give direction for specific milestones
 - [ ] Export/import
  - [ ] For documents
  - [ ] For schema
+
+### [v2.0](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av2.0)
+
+- [ ] Multi OrientDB enviroment (SaaS)
+- [ ] OrientDB ETL
+- [ ] Timeseries support
