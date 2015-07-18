@@ -13,6 +13,8 @@ High-level road map for Orienteer: to give direction for specific milestones
 
 - [x] Widgets functionality
  - [x] Moving all pages to widgets approach
+- [ ] OOB widgets
+ - [ ] Security widget: ORole and OClass
 
 ### [v1.2](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.2)
 
@@ -26,7 +28,6 @@ High-level road map for Orienteer: to give direction for specific milestones
 - [ ] OOB widgets
  - [ ] OFunction widget
  - [ ] Widgets for vertexes and edges
- - [ ] Security widgets: global and per role
  - [ ] ToolsPage and widgets: SQL executor, OrientDB studio, Wicket-Console
  - [ ] Piwot widget
 - [ ] Audit logs
