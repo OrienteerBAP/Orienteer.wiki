@@ -2,6 +2,7 @@ Welcome to the Orienteer wiki!
 
 * [[Key Benefits|Benefits]]
 * [[Road Map]]
+* [[Screencasts]]
 
 # How-to
 
