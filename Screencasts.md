@@ -8,3 +8,4 @@
 - [ ] Security settings
 - [ ] Dashboards: overview, modification, widget's settings
 - [ ] Perspectives: overview, creation of new perspective
+- [ ] Data visualisation
