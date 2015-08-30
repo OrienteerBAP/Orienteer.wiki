@@ -13,14 +13,15 @@ High-level road map for Orienteer: to give direction for specific milestones
 
 - [x] Widgets functionality
  - [x] Moving all pages to widgets approach
-- [ ] OOB widgets
- - [ ] Security widget: ORole and OClass
+- [x] OOB widgets
+ - [x] Security widget: ORole and OClass
+- [x] In-place Localization
+ - [x] For schema objects
+ - [x] Document names/values
 
 ### [v1.2](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.2)
 
-- [ ] In-place Localization
- - [ ] For schema objects
- - [ ] Document names/values
+
 - [ ] Binding commands for specific classes
 - [ ] Widgets enhancement
  - [ ] Assigning dashboard to a specific role/user
