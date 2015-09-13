@@ -23,9 +23,6 @@ High-level road map for Orienteer: to give direction for specific milestones
 
 
 - [ ] Binding commands for specific classes
-- [ ] Widgets enhancement
- - [ ] Assigning dashboard to a specific role/user
- - [ ] Saving dashboard for a specific OClass or specific ODocument
 - [ ] OOB widgets
  - [ ] OFunction widget
  - [ ] Widgets for vertexes and edges
@@ -35,6 +32,9 @@ High-level road map for Orienteer: to give direction for specific milestones
 
 ### [v1.3](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.3)
 
+- [ ] Widgets enhancement
+ - [ ] Assigning dashboard to a specific role/user
+ - [ ] Saving dashboard for a specific OClass or specific ODocument
 - [ ] OOB Widgets
  - [ ] Clusters management
  - [ ] Scheduler management
