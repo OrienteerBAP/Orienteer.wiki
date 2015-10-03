@@ -19,6 +19,7 @@ Welcome to the Orienteer wiki!
 * [[Schema naming convention]]
 * [[Orienteer testing micro-framework]]
 * [[Ignoring changes in orienteer.properties file]]
+* [[Custom guice module]]
 * [[Widgets requirements]]
 
 ## Environments types
