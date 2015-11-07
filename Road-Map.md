@@ -19,8 +19,9 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [x] For schema objects
  - [x] Document names/values
 
-### [v1.2](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.2)
+[Released!](https://github.com/OrienteerDW/Orienteer/releases/tag/v1.0)
 
+### [v1.2](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.2)
 
 - [ ] Binding commands for specific classes
 - [ ] OOB widgets
@@ -28,7 +29,6 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [ ] Widgets for vertexes and edges
  - [ ] ToolsPage and widgets: SQL executor, OrientDB studio, Wicket-Console
  - [ ] Piwot widget
-- [ ] Audit logs
 
 ### [v1.3](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.3)
 
@@ -43,6 +43,7 @@ High-level road map for Orienteer: to give direction for specific milestones
 - [ ] Export/import
  - [ ] For documents
  - [ ] For schema
+- [ ] Audit logs
 
 ### [v2.0](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av2.0)
 
