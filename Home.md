@@ -2,6 +2,7 @@ Welcome to the Orienteer wiki!
 
 * [[Key Benefits|Benefits]]
 * [[Road Map]]
+* [JavaDocs](http://www.javadoc.io/doc/org.orienteer/orienteer-core)
 * [[Screencasts]]
 
 # How-to
