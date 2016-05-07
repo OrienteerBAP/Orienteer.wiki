@@ -1,5 +1,6 @@
 Welcome to the Orienteer wiki!
 
+* [User Guide](https://orienteer.gitbooks.io/orienteer/content/)
 * [[Key Benefits|Benefits]]
 * [[Road Map]]
 * [JavaDocs](http://www.javadoc.io/doc/org.orienteer/orienteer-core)
