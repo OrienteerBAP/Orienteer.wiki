@@ -26,6 +26,7 @@ Welcome to the Orienteer wiki!
 
 ## Environments types
 
-There are two options to runOrinteer:
+There are 3 options to runOrinteer:
 * web (artifact of orienteer-war project)
 * standalone (artifact of orienteer-standalone project)
+* docker
