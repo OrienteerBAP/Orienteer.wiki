@@ -23,15 +23,16 @@ High-level road map for Orienteer: to give direction for specific milestones
 
 ### [v1.2](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.2)
 
-- [ ] Binding commands for specific classes
+- [x] Business Process Management (Camunda)
 - [ ] OOB widgets
- - [ ] OFunction widget
- - [ ] Widgets for vertexes and edges
- - [ ] ToolsPage and widgets: SQL executor, OrientDB studio, Wicket-Console
- - [ ] Piwot widget
+ - [x] OFunction widget
+ - [x] Widgets for vertexes and edges
+ - [x] ToolsPage and widgets: SQL executor, Wicket-Console
+ - [x] Piwot widget
 
 ### [v1.3](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.3)
 
+- [ ] Binding commands for specific classes
 - [ ] Widgets enhancement
  - [ ] Assigning dashboard to a specific role/user
  - [ ] Saving dashboard for a specific OClass or specific ODocument
@@ -39,6 +40,7 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [ ] Clusters management
  - [ ] Scheduler management
  - [ ] Statistics
+ - [ ] OrientDB studio
  - [ ] Free HTML/JS editor
 - [ ] Export/import
  - [ ] For documents
