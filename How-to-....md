@@ -1,3 +1,10 @@
+# How-to
+
+* [[How to run Orienteer]]
+* [[How to make calculable property]]
+* [[How to localize interface, classes, properties, etc.| How to localize interface]]
+* [[How to name my classes and properties|Schema naming convention]]
+
 # Customization
 
 ## How to change Logo?
