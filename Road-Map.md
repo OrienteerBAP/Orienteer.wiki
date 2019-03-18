@@ -24,7 +24,7 @@ High-level road map for Orienteer: to give direction for specific milestones
 ### [v1.2](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.2)
 
 - [x] Business Process Management (Camunda)
-- [ ] OOB widgets
+- [x] OOB widgets
  - [x] OFunction widget
  - [x] Widgets for vertexes and edges
  - [x] ToolsPage and widgets: SQL executor, Wicket-Console
@@ -32,23 +32,35 @@ High-level road map for Orienteer: to give direction for specific milestones
 
 ### [v1.3](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.3)
 
-- [ ] Binding commands for specific classes
+- [x] Binding commands for specific classes
+- [x] Widgets enhancement
+ - [x] Saving dashboard for a specific OClass
+- [x] OOB Widgets
+ - [x] Clusters management
+ - [x] Scheduler management
+ - [x] Statistics
+- [x] OrientDB ETL
+
+### [v1.4](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.4)
+
+- [x] New UI
+- [x] Support of sending emails
+- [x] Support of users registration
+
+### Backlog
 - [ ] Widgets enhancement
  - [ ] Assigning dashboard to a specific role/user
- - [ ] Saving dashboard for a specific OClass or specific ODocument
-- [ ] OOB Widgets
- - [ ] Clusters management
- - [ ] Scheduler management
- - [ ] Statistics
+ - [ ] aving dashboard for a specific ODocument
  - [ ] OrientDB studio
  - [ ] Free HTML/JS editor
+ - [ ] Scheduler management
 - [ ] Export/import
  - [ ] For documents
  - [ ] For schema
 - [ ] Audit logs
 
+
 ### [v2.0](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av2.0)
 
 - [ ] Multi OrientDB enviroment (SaaS)
-- [ ] OrientDB ETL
 - [ ] Timeseries support
