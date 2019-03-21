@@ -19,7 +19,7 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [x] For schema objects
  - [x] Document names/values
 
-[Released!](https://github.com/OrienteerDW/Orienteer/releases/tag/v1.0)
+[Released!](https://github.com/OrienteerDW/Orienteer/releases/tag/v1.1)
 
 ### [v1.2](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.2)
 
@@ -29,6 +29,8 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [x] Widgets for vertexes and edges
  - [x] ToolsPage and widgets: SQL executor, Wicket-Console
  - [x] Piwot widget
+
+[Released!](https://github.com/OrienteerDW/Orienteer/releases/tag/v1.2)
 
 ### [v1.3](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.3)
 
@@ -41,11 +43,15 @@ High-level road map for Orienteer: to give direction for specific milestones
  - [x] Statistics
 - [x] OrientDB ETL
 
+[Released!](https://github.com/OrienteerDW/Orienteer/releases/tag/v1.3)
+
 ### [v1.4](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.4)
 
 - [x] New UI
 - [x] Support of sending emails
 - [x] Support of users registration
+
+[Released!](https://github.com/OrienteerDW/Orienteer/releases/tag/v1.4)
 
 ### Backlog
 - [ ] Widgets enhancement
