@@ -35,6 +35,7 @@ High-level road map for Orienteer: to give direction for specific milestones
 ### [v1.3](https://github.com/OrienteerDW/Orienteer/issues?q=milestone%3Av1.3)
 
 - [x] Binding commands for specific classes
+- [x] Orienteer Architect - UML-like tool for building datamodel
 - [x] Widgets enhancement
  - [x] Saving dashboard for a specific OClass
 - [x] OOB Widgets
