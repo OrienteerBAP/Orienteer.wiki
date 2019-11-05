@@ -1,0 +1,1 @@
+There are multiple  OOB generic methods to work with objects: `Create`, `Edit`, `Delete`, `Select`, `Release` and etc. But Orienteer has possibility to create custom methods for documents/objects of a specific class. For example, you can have button `Invite` on entity UserInvitation or `Run` on IntegrationConfiguration and etc.
