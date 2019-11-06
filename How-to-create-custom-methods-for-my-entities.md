@@ -2,6 +2,42 @@ There are multiple  OOB generic methods to work with objects: `Create`, `Edit`, 
 
 There are 2 ways to do that:
 
+# Defining just your own Command with OMethod annotation
+
+```java
+@OMethod(order=2,filters={
+		@OFilter(fClass = PlaceFilter.class, fData = "DASHBOARD_SETTINGS"),
+})
+public class UnhideWidgetCommand<T> extends AbstractModalWindowCommand<ODocument> {
+	private static final long serialVersionUID = 1L;
+	
+	public UnhideWidgetCommand(String id, IModel<ODocument> dashboardDocumentModel) {
+		super(id, "command.unhide", dashboardDocumentModel);
+		setIcon(FAIconType.plus);
+	}
+
+	@Override
+	protected void initializeContent(final ModalWindow modal) {
+		modal.setTitle(new ResourceModel("command.unhide"));
+		modal.setContent(new UnhideWidgetDialog<T>(modal.getContentId()) {
+			private static final long serialVersionUID = 1L;
+
+			@Override
+			protected void onSelectWidget(AbstractWidget<T> widget,
+					Optional<AjaxRequestTarget> targetOptional) {
+				targetOptional.ifPresent(modal::close);
+				widget.setHidden(false);
+				DashboardPanel<T> dashboard = getDashboardPanel();
+				targetOptional.ifPresent(target -> dashboard.getDashboardSupport().ajaxAddWidget(widget, target));
+			}
+		});
+		modal.setAutoSize(true);
+		modal.setMinimalWidth(300);
+	}
+
+}
+```
+
 # Defining your own IMethod
 
 You can define your own class IMethod:
@@ -38,3 +74,4 @@ public class NewContactMethod extends AbstractOMethod {
 }
 
 ``` 
+
