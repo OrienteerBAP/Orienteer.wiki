@@ -1,3 +1,7 @@
+# PLEASE GO TO [NEW WIKI](http://orienteerbap.github.io/Orienteer/wiki/)
+# THIS WIKI IS DEPRECATED
+
+
 Welcome to the Orienteer wiki!
 
 * [User Guide](https://orienteer.gitbooks.io/orienteer/content/)
