@@ -1,3 +1,7 @@
+# PLEASE GO TO [NEW WIKI](http://orienteerbap.github.io/Orienteer/wiki/)
+# THIS WIKI IS DEPRECATED
+
+
 * [[Home]]
 * [[Key Benefits|Benefits]]
 * [[Road Map]]
